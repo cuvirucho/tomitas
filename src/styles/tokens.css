@@ -1,0 +1,33 @@
+:root {
+  --ink: #0a0908;
+  --ink-soft: #141211;
+  --ivory: #f4efe6;
+  --ivory-dim: #ddd4c4;
+  --clay: #8b5a3c;
+  --ember: #c84b31;
+  --ember-deep: #8f2f1e;
+  --gold: #b89968;
+  --gold-soft: #d8c39a;
+  --mist: rgba(244, 239, 230, 0.08);
+  --mist-strong: rgba(244, 239, 230, 0.16);
+
+  --font-display: "Fraunces", "Times New Roman", serif;
+  --font-sans: "Inter", system-ui, -apple-system, Segoe UI, sans-serif;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-smooth: cubic-bezier(0.65, 0, 0.35, 1);
+
+  --page-pad: clamp(1.25rem, 4vw, 3.5rem);
+  --max: 1440px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
